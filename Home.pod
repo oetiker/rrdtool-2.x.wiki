@@ -1,1 +1,1 @@
-Welcome to the RRDtool2x wiki! [[Overview]]
+Welcome to the RRDtool2x wiki!
