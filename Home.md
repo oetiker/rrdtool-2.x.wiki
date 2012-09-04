@@ -1,0 +1,1 @@
+Welcome to the RRDtool2x wiki!
