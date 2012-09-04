@@ -1,1 +1,1 @@
-Welcome to the RRDtool2x wiki! L<Overview.pod>
+Welcome to the RRDtool2x wiki! [[Overview]]
