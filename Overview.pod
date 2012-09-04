@@ -1,0 +1,10 @@
+=head1 Manifest
+
+=head2 Objective
+
+A re-implementation of RRDtool, taking the lessons learned over the last 12 years into account.
+
+=head2 Context
+
+
+
