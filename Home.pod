@@ -1,1 +1,1 @@
-=head1 Welcome to the RRDtool2x wiki!
+Hello World
