@@ -52,3 +52,7 @@ publish
 The new RRDtool 2.x design addresses all the complex issued not easily changed by altering RRDtool 1.x. Most of the RRDtool 1.x functionality will be present in 2.x, allowing the creation of a compatibility API, that emulates 1.x behavior and interfaces on top of the 2.x API.
 
 =cut
+
+=head2 AUTHOR
+
+Tobi Oetiker E<lt>L<tobi@oetiker.ch>E<gt>
