@@ -1,5 +1,3 @@
-=head1 Home - Re-Engineering RRDtool for the next 15 years
-
 =head2 CONTEXT
 
 In the last 15 years, RRDtool has become an integral part of many monitoring applications.
