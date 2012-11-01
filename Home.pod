@@ -1,1 +1,5 @@
-Hello World
+=head1 Re-Engineering RRDtool for the next 15 years
+
+In the last 15 years, RRDtool has become an integral part of many monitoring applications.
+Its applications have spread far and wide. Way beyond the initial vision. It is used in tiny embedded systems as well as huge enterprise monitoring systems with hundreds of thousands of data sources logging into round robin databases.
+
