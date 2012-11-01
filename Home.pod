@@ -1,4 +1,4 @@
-=head2 Home - Re-Engineering RRDtool for the next 15 years
+=head1 Home - Re-Engineering RRDtool for the next 15 years
 
 =head2 CONTEXT
 
@@ -9,5 +9,8 @@ My main concerns when designing applications is to come up with simple and logic
 
 =head2 VISION
 
+Part of the success of RRDtool is based on the fact, that a single package takes care of all your time series data storage, retrieval and presentation needs. Any future version of RRDtool will do the same, but only more so. 
 
-Many 
+=head2 BACKWARD COMPATIBILITY
+
+The new RRDtool 2.x design addresses all the complex issued not easily changed by altering RRDtool 1.x. Most of the RRDtool 1.x functionality will be present in 2.x, allowing the creation of a compatibility API, that emulates 1.x behavior and interfaces on top of the 2.x API.
