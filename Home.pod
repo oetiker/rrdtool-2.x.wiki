@@ -1,4 +1,4 @@
-=head1 Home - Re-Engineering RRDtool for the next 15 years
+=head2 Home - Re-Engineering RRDtool for the next 15 years
 
 =head2 CONTEXT
 
