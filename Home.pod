@@ -41,7 +41,7 @@ Launch a CrowdFunding project to raise the money for the implementation.
 
 Implement
 
-=item 5.
+=item 7.
 
 publish
 
