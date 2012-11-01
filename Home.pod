@@ -39,13 +39,27 @@ Implement
 
 =item 7.
 
-publish
+Release 2.x
 
 =back
 
-=head1 BACKWARD COMPATIBILITY
+=head1 REQUIREMENTS
+
+=over
+
+=item Test Suite
+
+All rrdtool 2.x functionality will be exercised by a test suite.
+
+=item Backward Compatibility
 
 The new RRDtool 2.x design addresses all the complex issued not easily changed by altering RRDtool 1.x. Most of the RRDtool 1.x functionality will be present in 2.x. An 1.x compatibility API will emulate the 1.x behavior on top of the 2.x API.
+
+=item Free Software License
+
+RRDtool 1.x is GNU GPL V2 licensed. I am quite happy with the result, but I could imagine to move to LGPL V3 with 2.x depending on user and especially contributor feedback.
+
+=back
 
 =head1 AUTHOR
 
