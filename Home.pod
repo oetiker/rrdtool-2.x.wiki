@@ -1,13 +1,13 @@
-=head1 RRDtool 2.x - Re-Engineering RRDtool for the next 15 years
+=head1 Home - Re-Engineering RRDtool for the next 15 years
 
-=head1 CONTEXT
+=head2 CONTEXT
 
 In the last 15 years, RRDtool has become an integral part of many monitoring applications.
 Its applications have spread far and wide. Way beyond the initial vision. It is used in tiny embedded systems as well as huge enterprise monitoring systems with hundreds of thousands of data sources logging into round robin databases.
 
 My main concerns when designing applications is to come up with simple and logical interfaces, covering all the necessary functionality and providing a path for further enhancement. This has worked very well with RRDtool 1.x, but there are some fundamental design elements that are not so easily changed.
 
-=head1 VISION
+=head2 VISION
 
 
 Many 
