@@ -1,7 +1,7 @@
-In the last 15 years, RRDtool has become an integral part of many monitoring applications.
+B<In the last 15 years, RRDtool has become an integral part of many monitoring applications.
 Its applications have spread far and wide. Way beyond the initial vision. It is used in tiny embedded systems as well as huge enterprise monitoring systems with hundreds of thousands of data sources logging into round robin databases.
 
-My main concerns when designing applications is to come up with simple and logical interfaces, covering all the necessary functionality and providing a path for further enhancement. This has worked very well with RRDtool 1.x, but there are some fundamental design elements that are not so easily changed.
+My main concerns when designing applications is to come up with simple and logical interfaces, covering all the necessary functionality and providing a path for further enhancement. This has worked very well with RRDtool 1.x, but there are some fundamental design elements that are not so easily changed.>
 
 =head1 VISION
 
@@ -49,19 +49,17 @@ Release 2.x
 
 =item Test Suite
 
-All rrdtool 2.x functionality is exercised by a test suite.
+All 2.x functionality is exercised by a test suite.
 
 =item Backward Compatibility
 
-The new RRDtool 2.x design addresses all the complex issued not easily changed by altering RRDtool 1.x. Most of the RRDtool 1.x functionality will be present in 2.x. An 1.x compatibility API emulates the 1.x behavior on top of the 2.x API.
+The 2.x design addresses all the complex issued not easily changed by altering RRDtool 1.x. Most of the 1.x functionality is present in RRDtool 2.x. An 1.x compatibility API emulates the 1.x behavior on top of the 2.x API.
 
 =back
 
 =head1 FREE SOFTWARE LICENSE
 
 A suitable Free Software License for RRDtool 2.x is to be determined based on feedback from the people financing the development. It could be GNU GPL V2, V3, GNU LGPL
-
-=back
 
 =head1 AUTHOR
 
