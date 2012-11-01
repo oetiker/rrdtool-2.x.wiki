@@ -9,7 +9,43 @@ My main concerns when designing applications is to come up with simple and logic
 
 =head2 VISION
 
-Part of the success of RRDtool is based on the fact, that a single package takes care of all your time series data storage, retrieval and presentation needs. Any future version of RRDtool will do the same, but only more so. 
+Part of the success of RRDtool is based on the fact, that a single package takes care of all your time series data storage, retrieval and presentation needs. Any future version of RRDtool will do the same, but only more so. The main goal of the 2.x rewrite is to define clear internal APIs for the interaction of the individual components of RRDtool. This will make it possible to replace or drastically modify one component without changes to the rest of the system. To some extent, this pattern was already present in RRDtool 1.x, but especially in the data storage layer the structure does not lend itself to extensions all that well.
+
+=head2 PROJECT
+
+Rewriting RRDtool is a major software engineering effort. To get this done in a deterministic and orderly fashion, development will follow the following path:
+
+=over
+
+=item 1.
+
+Collect requirements, using the GitHub Issue Tracker
+
+=item 2.
+
+Triage requirements
+
+=item 2.
+
+Create a coherent, modular design, down to the internal API level.
+
+=item 4.
+
+Plan and budget the implementation.
+
+=item 3.
+
+Launch a CrowdFunding project to raise the money for the implementation.
+
+=item 4.
+
+Implement
+
+=item 5.
+
+publish
+
+=back
 
 =head2 BACKWARD COMPATIBILITY
 
