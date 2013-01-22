@@ -14,7 +14,6 @@ differ in their representation of NANs.
 The portable RRD format should work on all platforms transparently. My first idea was to leverage Suns XDR format for RRD. Unfortunately, XDR does not handle NANs, which are pretty essential for RRDtool. So I did some investigations into binary representation of [http://en.wikipedia.org/wiki/IEEE_754 IEEE 754] floating point data. I found that it is actually pretty simple to bridge the gap between the different architectures. The following program helped a lot in this task. It shows the binary representation of a few 'interesting' floating point values.
 
 {{{
-#!c
 #include <stdio.h>
 #include <inttypes.h>
 typedef union INSPECTOR {
