@@ -1,9 +1,12 @@
-=head1 NAME
+=head1 File Structure
 
-File Structure
+=head2 Objective
 
-=head1 SYNOPSIS
+RRDtool's shines when handling time series data. In rrdtool 1.x the data format was quite rigid.
+Which had its advantages in being pretty simple, but also that it was limited and rather awkward to enhance.
 
-=head1 DESCRIPTION
+=head Structure
 
+Ryan had jotted down ideas for an extent based RRD format in 
+https://github.com/oetiker/rrdtool-2.x/issues/15
 
