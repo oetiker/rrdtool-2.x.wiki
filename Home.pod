@@ -11,29 +11,35 @@ a visualization component. The two interact over a public API, so that they can 
 
 The following documents describe the design in detail
 
-=over
-
-=item General
+=head2 General
 
 =over
 
-=item L<Application Design|http://github.com/oetiker/rrdtool-2.x/wiki/Application-Design>
+=item *
 
-=item L<API|Api>
+L<Application Design|http://github.com/oetiker/rrdtool-2.x/wiki/ApplicationDesign>
 
-=item L<Backward Compatibility|BackwardCompatibility>
+=item *
+
+L<API|http://github.com/oetiker/rrdtool-2.x/wiki/API>
+
+=item *
+
+L<Backward Compatibility|http://github.com/oetiker/rrdtool-2.x/wiki/BackwardCompatibility>
 
 =back
 
-=item Database
+=head2 Database
 
 =over
 
-=item L<Dataformat>
+=item *
 
-=back
+L<Dataformat|http://github.com/oetiker/rrdtool-2.x/wiki/DataFormat>
 
-=item L<Visualization>
+=head2 Visualization
+
+=over
 
 =back
 
