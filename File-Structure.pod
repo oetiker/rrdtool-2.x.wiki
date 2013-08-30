@@ -8,5 +8,5 @@ Which had its advantages in being pretty simple, but also that it was limited an
 =head Structure
 
 Ryan had jotted down ideas for an extent based RRD format in 
-https://github.com/oetiker/rrdtool-2.x/issues/15
+#15
 
