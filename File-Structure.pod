@@ -7,6 +7,4 @@ Which had its advantages in being pretty simple, but also that it was limited an
 
 =head2 Structure
 
-Ryan had jotted down ideas for an extent based RRD format in 
-[[#15]]
-
+Ryan had jotted down ideas for an extent based RRD format in L<#15|https://github.com/oetiker/rrdtool-2.x/issues/15>.
