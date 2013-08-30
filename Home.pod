@@ -17,7 +17,7 @@ The following documents describe the design in detail
 
 =over
 
-=item L<Application Design|/ApplicationDesign>
+=item L<Application Design|http://github.com/oetiker/rrdtool-1.x/wiki/ApplicationDesign>
 
 =item L<API|Api>
 
