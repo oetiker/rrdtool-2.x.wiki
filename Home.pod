@@ -28,9 +28,21 @@
 
 =back
 
-=head2 Visualization
+=head2 Reporting
 
 =over
+
+=item *
+
+[[RRDQL - RRD Query Language]]
+
+=item *
+
+[[Chart Generation]]
+
+=item *
+
+[[Interactive Charts]]
 
 =back
 
