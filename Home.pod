@@ -4,10 +4,37 @@ Design Overview
 
 =head1 SYNOPSIS
 
-RRDtool 2.x consist of ... 
+RRDtool 2.x is split into two main components. A time-series database engine and
+a visualization component. The two interact over a public API, so that they can also be used independently of each other.
 
 =head1 DESCRIPTION
 
-...
+The following documents describe the design in detail
+
+=over
+
+=item General
+
+=over
+
+=item L<Application Design|Design>
+
+=item L<API|Api>
+
+=item L<Backward Compatibility|BackwardCompatibility>
+
+=back
+
+=item Database
+
+=over
+
+=item L<Dataformat>
+
+=back
+
+=item L<Visualization>
+
+=back
 
 =cut
