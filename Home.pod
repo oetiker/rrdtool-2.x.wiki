@@ -16,6 +16,10 @@
 
 =item *
 
+[[Storage API]]
+
+=item *
+
 [[Portable Dataformat]]
 
 =item *
