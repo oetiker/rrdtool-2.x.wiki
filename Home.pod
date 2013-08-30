@@ -17,16 +17,7 @@ The following documents describe the design in detail
 
 =item *
 
-L<Application Design|http://github.com/oetiker/rrdtool-2.x/wiki/ApplicationDesign>
-[[ApplicationDesign]]
-
-=item *
-
-L<API|http://github.com/oetiker/rrdtool-2.x/wiki/API>
-
-=item *
-
-L<Backward Compatibility|http://github.com/oetiker/rrdtool-2.x/wiki/BackwardCompatibility>
+[[Application Design]]
 
 =back
 
@@ -36,7 +27,13 @@ L<Backward Compatibility|http://github.com/oetiker/rrdtool-2.x/wiki/BackwardComp
 
 =item *
 
-L<Dataformat|http://github.com/oetiker/rrdtool-2.x/wiki/DataFormat>
+[[Portable Data Format]]
+
+=item *
+
+[[File Structure]]
+
+=back
 
 =head2 Visualization
 
