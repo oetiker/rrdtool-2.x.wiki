@@ -38,7 +38,7 @@
 
 =item *
 
-[[Chart Generation]]
+[[Static Charts]]
 
 =item *
 
