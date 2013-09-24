@@ -1,6 +1,6 @@
 =head1 Engineering Goals for Application Design
 
-Generic considerations for the design of the rrdtool application
+Generic goals for the design of rrdtool 2
 
 =over
 
@@ -14,14 +14,22 @@ consistant error handling (maybe L<http://code.google.com/p/exceptions4c> to sup
 
 =item 3
 
-system for passing large blocks of data between functions
+system for passing large blocks of data between function blocks
 
 =item 4
 
-standard for documenting api
+naming scheme for functions and variables
 
 =item 5
 
+standard for documenting api
+
+=item 6
+
 test suit
+
+=item 7
+
+developer documentation, describing implementation system.
 
 =back
