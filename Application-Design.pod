@@ -18,21 +18,25 @@ system for passing large blocks of data between function blocks
 
 =item 4
 
-naming scheme for functions and variables
+naming convention for functions and variables
 
 =item 5
 
-plugable objects to enhance functionality
+external API suitable for implementing a REST and a command line interface
 
 =item 6
 
-standard for documenting api
+plugable function objects to enhance functionality
 
 =item 7
 
-test suit
+standard for documenting api
 
 =item 8
+
+test suit
+
+=item 9
 
 developer documentation, describing implementation system.
 
