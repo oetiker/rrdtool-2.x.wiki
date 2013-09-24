@@ -30,7 +30,7 @@
 
 =item *
 
-[[File Structure]]
+[[Portable Dataformat]]
 
 =back
 
