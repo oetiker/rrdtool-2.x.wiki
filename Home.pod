@@ -38,4 +38,7 @@
 
 =back
 
-=cut
+=head1 OR ...
+
+What if the design of rrdtool 2 was mimicking that L<sqlite|http://www.sqlite.org> or L<UnQLite|http://unqlite.org> leaving all the web and command line features 'outside'.
+Maybe even enhancing one of the two projects with a time series data type ...
