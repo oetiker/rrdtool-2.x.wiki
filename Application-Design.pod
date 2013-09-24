@@ -22,17 +22,13 @@ naming scheme for functions and variables
 
 =item 5
 
-work on 64 bit time platform independently L<Issue 22|https://github.com/oetiker/rrdtool-2.x/issues/22>.
+standard for documenting api
 
 =item 6
 
-standard for documenting api
-
-=item 7
-
 test suit
 
-=item 8
+=item 7
 
 developer documentation, describing implementation system.
 
