@@ -22,6 +22,10 @@ Hidden datastores for complex consolidation function like holt winters aberrant 
 
 plugin interface for consolidation functions
 
+=item 6
+
+work on 64-bit time_t everywhere L<Issue 22|https://github.com/oetiker/rrdtool-2.x/issues/22>.
+
 =back
 
 =head2 Reference
