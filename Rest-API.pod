@@ -1,0 +1,21 @@
+=head1 Engineering Goals REST API
+
+=over
+
+=item *
+
+built in webserver for development or reverse proxy operations
+
+=item *
+
+fcgi interface
+
+=item *
+
+access control friendly API - file path and operation in url
+
+=back
+
+=head2 Reference
+
+Embeddable webserver L<Mongoose|https://github.com/cesanta/mongoose>
