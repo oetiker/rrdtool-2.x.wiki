@@ -1,6 +1,4 @@
-=head1  Design Overview
-
-=head2 General
+=head1 Engineering Goals
 
 =over
 
@@ -8,15 +6,27 @@
 
 [[Application Design]]
 
-=back
+=item *
 
-=head2 Database
-
-=over
+[[Time Series Database]]
 
 =item *
 
-[[Storage API]]
+[[Data Access]]
+
+=item *
+
+[[Static Graphs]]
+
+=item *
+
+[[Interactive Graphs]]
+
+=back
+
+=head1 Tech Notes
+
+=over
 
 =item *
 
@@ -25,24 +35,6 @@
 =item *
 
 [[File Structure]]
-
-=back
-
-=head2 Reporting
-
-=over
-
-=item *
-
-[[RRDQL - RRD Query Language]]
-
-=item *
-
-[[Static Charts]]
-
-=item *
-
-[[Interactive Charts]]
 
 =back
 
