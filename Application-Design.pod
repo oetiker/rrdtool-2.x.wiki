@@ -1,6 +1,6 @@
 =head1 Engineering Goals for Application Design
 
-Generic goals for the design of rrdtool 2
+Generic goals for the design of rrdtool 2.x
 
 =over
 
