@@ -1,3 +1,27 @@
-=head1 Application Design
+=head1 Engineering Goals for Application Design
 
-Notes on the overall design of rrdtool 2.x
+Generic considerations for the design of the rrdtool application
+
+=over
+
+=item 1
+
+thread-safe library
+
+=item 2
+
+consistant error handling (maybe L<http://code.google.com/p/exceptions4c> to support exceptions)
+
+=item 3
+
+system for passing large blocks of data between functions
+
+=item 4
+
+standard for documenting api
+
+=item 5
+
+test suit
+
+=back
