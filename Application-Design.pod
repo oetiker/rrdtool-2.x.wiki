@@ -22,13 +22,17 @@ naming scheme for functions and variables
 
 =item 5
 
-standard for documenting api
+plugable objects to enhance functionality
 
 =item 6
 
-test suit
+standard for documenting api
 
 =item 7
+
+test suit
+
+=item 8
 
 developer documentation, describing implementation system.
 
