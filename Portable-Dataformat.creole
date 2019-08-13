@@ -596,10 +596,3 @@ Based on this information a portable RRDtool data format that works at least on
 PPC, x86, Itanium, PARISC, ARM4, ARM5, Alpha, MIPS and SPARC will be not all that difficult to design.
 
 Information on other architectures is welcome.
-
-== Workaround ==
-
-The [https://dev.leipzig.freifunk.net/trac/wiki/TIRD TIRD] project is providing statically
-linked binaries and a qemu wrapper allowing you to dump rrd files from other architectures.
-We use this to dump rrd files downloaded from small embedded boxes whose cpu power is too weak
-to do the dump for themselves as well as the file size of the xml overhead to large.
